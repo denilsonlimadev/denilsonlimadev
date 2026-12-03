@@ -45,13 +45,15 @@ Estudante de Engenharia de Software na Universidade de Brasília (**UnB — FCTE
   <table border="0">
     <tr>
       <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=denilsonlimadev&show_icons=true&theme=blue-green&include_all_commits=true" height="170px" alt="GitHub Stats" />
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=denilsonlimadev&theme=blue_green" height="175px" alt="GitHub Stats" />
       </td>
       <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=denilsonlimadev&layout=compact&theme=blue-green" height="170px" alt="Top Languages" />
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=denilsonlimadev&theme=blue_green" height="175px" alt="Top Languages" />
       </td>
     </tr>
   </table>
+  <br />
+  <img src="https://streak-stats.demolab.com/?user=denilsonlimadev&theme=blue-green&hide_border=false" height="165px" alt="GitHub Streak" />
 </div>
 
 ---
